@@ -20,7 +20,7 @@ modify the components. -->
 [`SerdeJson`]: https://docs.rs/serde_mosaic/0.3.1/serde_mosaic/format/struct.SerdeJson.html
 [`Format`]: https://docs.rs/serde_mosaic/0.3.1/serde_mosaic/format/trait.Format.html
 [`serde_json`]: https://docs.rs/serde_json/latest/serde_json/
-[`yaml_serde`]: https://docs.rs/yaml_serde/latest/yaml_serde/
+[`serde_yaml`]: https://docs.rs/serde_yaml/latest/serde_yaml/
 
 [![Documentation](https://docs.rs/serde_mosaic/badge.svg)](https://docs.rs/serde_mosaic)
 
@@ -366,7 +366,7 @@ database entries.
 ## YAML
 
 Enabling the `serde_yaml` feature provides the [`SerdeYaml`] database format.
-This format uses the [`yaml_serde`] crate for serializing and deserializing the
+This format uses the [`serde_yaml`] crate for serializing and deserializing the
 database entries.
 
 # Examples in the `/tests` directory

@@ -30,7 +30,7 @@ fn test_serialize_and_deserialize() {
           name: steel
         "
         };
-        assert_eq!(text, expected);
+        assert_eq!(text.strip_prefix("---\n").unwrap_or(&text), expected);
 
         let de_shovel: Shovel = serde_yaml::from_str(&text).unwrap();
         assert_eq!(se_shovel, de_shovel);
@@ -70,7 +70,7 @@ fn test_serialize_and_deserialize_opt() {
             name: ceramic
         "
         };
-        assert_eq!(text, expected);
+        assert_eq!(text.strip_prefix("---\n").unwrap_or(&text), expected);
 
         let de_cupboard: Cupboard = serde_yaml::from_str(&text).unwrap();
         assert_eq!(se_cupboard, de_cupboard);

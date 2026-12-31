@@ -23,6 +23,7 @@ modify the components. -->
 [`serde_yaml`]: https://docs.rs/serde_yaml/latest/serde_yaml/
 
 [![Documentation](https://docs.rs/serde_mosaic/badge.svg)](https://docs.rs/serde_mosaic)
+[![CI](https://github.com/StefanMathis/serde_mosaic/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanMathis/serde_mosaic/actions/workflows/ci.yml)
 
 Composable serialization and deserialization for Rust structs.
 
